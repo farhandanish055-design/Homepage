@@ -1,0 +1,114 @@
+/* RESET */
+* {
+  margin: 0; /* buang default spacing */
+  padding: 0;
+  box-sizing: border-box; /* better sizing */
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* HERO */
+.hero {
+  display: flex; /* susun kiri kanan */
+  align-items: center;
+  gap: 30px;
+  background: #0e8aa7; /* biru */
+  padding: 60px 20px;
+}
+
+.hero-img {
+  width: 300px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2); /* shadow */
+}
+
+.about-card {
+  background: white; /* card putih */
+  padding: 30px;
+  max-width: 500px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+
+/* PROJECT */
+.projects {
+  padding: 40px 20px;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 column */
+  gap: 30px;
+}
+
+.card {
+  background: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* bahagian atas card */
+.card-top {
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+/* content bawah */
+.card-body {
+  padding: 15px;
+}
+
+/* warna */
+.red { background: #b22222; }
+.purple { background: #7a6ccf; }
+.green { background: #5a8f5a; }
+.pink { background: #b565a7; }
+.orange { background: #d28b36; }
+.blue { background: #4f8fb3; }
+
+/* CONTACT */
+.contact {
+  background: #0e8aa7;
+  color: white;
+  padding: 60px 20px;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.contact img {
+  width: 350px;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .project-grid {
+    grid-template-columns: repeat(2, 1fr); /* tablet */
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    flex-direction: column; /* stack */
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr; /* mobile */
+  }
+
+  .contact-container {
+    flex-direction: column;
+  }
+}
